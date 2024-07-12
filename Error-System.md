@@ -69,11 +69,14 @@ This error is triggered by:
 This error can disguise itself as if it was not triggered by `raise`
 
 ## !NET
+![image](https://github.com/user-attachments/assets/72fc877c-056b-40a6-a532-405fafbe53b5)
 
 Not connected to the Internet or connection problem
 
 Rarely used
 ## UNDERAGE?
+![image](https://github.com/user-attachments/assets/267760a3-32a7-4862-8687-8dea8d90f972)
+
 This error is just for ~~shits~~ raises and giggles
 
 It has a special message if your system's region is set to United States
